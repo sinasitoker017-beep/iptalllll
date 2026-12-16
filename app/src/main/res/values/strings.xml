@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="nav_console">Konsol</string>
+    <string name="nav_tasks">Görevler</string>
+    <string name="nav_memory">Hafıza</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="state_idle">HAZIR</string>
+    <string name="state_listening">DİNLİYOR</string>
+    <string name="state_thinking">DÜŞÜNÜYOR</string>
+    <string name="state_executing">İŞLEM YAPIYOR</string>
+    <string name="state_speaking">CEVAPLIYOR</string>
+    <string name="state_confirm">ONAY BEKLİYOR</string>
+    <string name="state_offline">YEREL MOD</string>
+    <string name="state_error">HATA</string>
+    <string name="action_stop_all">Durdur</string>
+    <string name="action_approve">Onayla ve Çalıştır</string>
+    <string name="action_cancel">İptal Et</string>
+    <string name="input_hint">JARVIS\'e bir komut veya soru yazın…</string>
+    <string name="mic_content_desc">Sesli komut başlat veya durdur</string>
+    <string name="vision_content_desc">Ekran görüntüsü veya fotoğraf seç</string>
+    <string name="send_content_desc">Komutu gönder</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Kişisel sesli ve görsel yapay zekâ Android asistanı",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
